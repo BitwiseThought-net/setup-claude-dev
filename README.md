@@ -1,3 +1,5 @@
+[![Secret scan](https://github.com/BitwiseThought-net/setup-claude-dev/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/BitwiseThought-net/setup-claude-dev/actions/workflows/secret-scan.yml)
+
 # Claude-Local-Dev Client 🚀
 
 Run a private, enterprise-grade AI coding assistant on your own hardware for \$0.00. This project automates the orchestration between **Claude Code** and a local **Ollama** server, providing a full VS Code-integrated environment with zero data leakage and zero API costs.
